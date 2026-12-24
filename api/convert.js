@@ -1,13 +1,13 @@
 import crypto from "crypto";
 
-const SHOPEE_AFFILIATE_ID = process.env.SHOPEE_AFFILIATE_ID || "17340760181";
+const SHOPEE_AFFILIATE_ID = process.env.SHOPEE_AFFILIATE_ID || "17333160125";
 const LAZADA_BASE_URL = (process.env.LAZADA_BASE_URL || "https://api.lazada.vn").replace(/\/+$/, "");
 const LAZADA_API_PATH = process.env.LAZADA_API_PATH || "/marketing/getlink";
 const LAZADA_PARTNER_ID = process.env.LAZADA_PARTNER_ID || "lazop-sdk-php-affiliate-1.0";
 
 const SHP_TODAY_API_URL = process.env.SHP_TODAY_API_URL || "https://shp.today/create-link.php";
 const SHP_TODAY_API_KEY =
-  process.env.SHP_TODAY_API_KEY || "st_d37cd31cbe20cb8dabdec3d1cbf1714c0c8d3035";
+  process.env.SHP_TODAY_API_KEY || "st_4d35b25f9be194745a119aad070d7ae6d8553439";
 
 function jsonError(res, status, error) {
   return res.status(status).json({ success: false, error });
